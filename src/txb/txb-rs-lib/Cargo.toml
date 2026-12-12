@@ -8,7 +8,7 @@ repository = "https://github.com/OSA413/Sonic4_Tools"
 license = "MIT"
 
 [dependencies]
-common_binary = { path = "../../../tools_common_src/src/binary" }
+common_binary = { path = "../../../src_tools_common/src/binary" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 

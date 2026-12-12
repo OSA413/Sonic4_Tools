@@ -9,7 +9,7 @@ license = "MIT"
 
 [dependencies]
 txb-rs-lib = { path = "../txb-rs-lib" }
-common_binary = { path = "../../../tools_common_src/src/binary" }
+common_binary = { path = "../../../src_tools_common/src/binary" }
 
 [build-dependencies]
 winresource = "0.1.31"

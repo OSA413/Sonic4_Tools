@@ -11,8 +11,8 @@ license = "MIT"
 
 [dependencies]
 amb-rs-lib = { path = "../amb-rs-lib" }
-common_utils = { path = "../../../tools_common_src/src/utils" }
-common_binary = { path = "../../../tools_common_src/src/binary" }
+common_utils = { path = "../../../src_tools_common/src/utils" }
+common_binary = { path = "../../../src_tools_common/src/binary" }
 
 [dev-dependencies]
 serde = "1.0.228"
