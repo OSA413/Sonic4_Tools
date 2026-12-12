@@ -10,7 +10,7 @@ license = "MIT"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-common_binary = { path = "../../common/binary" }
+common_binary = { path = "../../../tools_common_src/src/binary" }
 
 [lints]
 workspace = true

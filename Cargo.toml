@@ -1,8 +1,5 @@
 [workspace]
 members = [
-    "src/common/utils",
-    "src/common/binary",
-
     "src/amb/amb-rs",
     "src/amb/amb-rs-lib",
     "src/amb/amb-rs-tests",

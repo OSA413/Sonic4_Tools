@@ -1,0 +1,3 @@
+[submodule "tools_common_src"]
+	path = tools_common_src
+	url = https://github.com/OSA413/tools-common
